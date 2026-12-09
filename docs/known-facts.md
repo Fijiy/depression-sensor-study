@@ -80,6 +80,8 @@ Name note: in "Li Yi", **Yi is the family name**, so cite as "Yi L". An ORCID th
 
 You can test the same *number* of sensors (2 EEG + 6 fNIRS) in Yi's data. That is a sensor-count test, not a copy of the Mohamed headset. Deleting channels from a big device also keeps that device's noise and contact quality. It does not show how a cheap device would perform.
 
+**PhysioNet comes closer to the Mohamed layout, but it is still not a match.** PhysioNet's 32 EEG sites, from its [coordinate file](https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEG_32_Channel_mapping.xyz), are AF3, AF4, F7, F8, F3, Fz, F4, FT7, FT8, FC5, FC3, FC4, FC6, C5, C1, Cz, C2, C6, CP3, CP4, CP1, CP2, P7, P3, Pz, P4, P8, PO7, PO3, PO4, PO8, and Oz. That list has **no Fp1 or Fp2**. AF3 and AF4 sit just behind them, and the fNIRS optodes cover the forehead. So "AF3 + AF4 EEG + forehead fNIRS" is a *forehead-only approximation* of the Mohamed idea. But PhysioNet measures stress, not depression (see section 4).
+
 ## 4. PhysioNet EEG–fNIRS stress dataset: public practice data
 
 **Dataset:** Roy and Nuamah, "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction," version 1.0.0, PhysioNet (27 Feb 2026). [Dataset page](https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/) · DOI [10.13026/x3vc-p627](https://doi.org/10.13026/x3vc-p627) · License: ODbL 1.0. Downloads work without a login.

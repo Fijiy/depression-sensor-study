@@ -38,6 +38,22 @@ Some key words:
 
 Verified facts about both datasets, plus the author contacts, are in [`known-facts.md`](known-facts.md).
 
+**The Yi data may never arrive.** The student really wants it, but the project must still produce a result without it. The fallback is not decided yet. Each option changes the question a little:
+
+- **PhysioNet only.** It keeps EEG + fNIRS and the reduced-sensor idea, but the target becomes stress-task condition, **not depression**.
+- **A public EEG-only depression dataset.** It keeps depression and the reduced-sensor idea, but drops fNIRS. Candidates mentioned from memory, **not yet verified**:
+  - **MODMA** (Lanzhou University). Reported to include a 128-electrode EEG set and a 3-electrode forehead EEG set. Access is by application.
+  - **Mumtaz et al. 2016**. Reported as 19-electrode EEG, MDD vs. healthy, publicly downloadable.
+- **Run both**, then swap in Yi if it arrives.
+
+Checking which public depression datasets really exist, and how to get them, is an early research task.
+
+## The Mohamed headset (where the idea came from)
+
+Mohamed et al. (2021) built a cheap prototype headset. Its parts cost about USD 130. It used 2 EEG electrodes at Fp1/Fp2 on the forehead and 6 fNIRS light paths. It was never tested on people with depression. It inspired this project's question: is a tiny setup like this good enough?
+
+No available dataset matches its exact layout. Yi has no Fp1/Fp2. PhysioNet has no Fp1/Fp2 either, but its AF3/AF4 electrodes plus forehead fNIRS come close. So the project can test **"a Mohamed-sized setup"** (2 EEG + about 6 fNIRS), or a forehead-only approximation, but **not the Mohamed device itself**. Details are in [`known-facts.md`](known-facts.md), section 3.
+
 ## What "done" looks like (student's words, to be sharpened)
 
 The student wants:
