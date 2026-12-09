@@ -1,0 +1,17 @@
+# Internal internship documents: local only, never commit (repo is public)
+context/
+
+# Datasets: never commit raw or received data (Yi data is shared privately; PhysioNet is large)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
