@@ -2,8 +2,8 @@
 
 Before planning or building anything, read:
 
-1. `docs/project-brief.md`: where the project came from, the research idea, the deliverables, and lessons from the first attempt.
-2. `docs/known-facts.md`: verified facts carried over from the first attempt (datasets, author contacts, related work). Don't research these again unless something must be re-checked.
+1. `docs/internship-context.md`: the internship assignment, the final deliverables still wanted, the student's goals, and the data situation.
+2. `docs/reading-list.md`: papers and datasets to start from. These are pointers, not requirements.
 3. `context/internship/`: the original internship documents. **Local only.** This folder is gitignored and must never be committed, because the repo is public. Summarize these documents. Never paste them into issues.
 
 ## Audience and communication

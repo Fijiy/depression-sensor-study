@@ -2,7 +2,7 @@
 
 **Status:** Not sent yet (as of 2026-12-08). Update this line when it is sent and when anyone replies. Never put received data, passwords, or download links in this repo.
 
-**Why this route:** The paper's data-availability statement says the data are available on request to a corresponding author. Jinyan Sun and Jiaquan Liang are corresponding authors with recently confirmed addresses. Li Yi is the first author. Details and sources are in [`known-facts.md`](known-facts.md).
+**Why this route:** The paper's data-availability statement says the data are available on request to a corresponding author. Jinyan Sun and Jiaquan Liang are corresponding authors with recently confirmed addresses. Li Yi is the first author. Addresses come from the paper and the authors' recent publications. Re-check them before sending.
 
 **Send from:** the student's own email account.
 

@@ -7,12 +7,12 @@ This project uses two kinds of brain recording together:
 - **EEG** measures electrical activity through scalp electrodes.
 - **fNIRS** measures blood-oxygen changes using near-infrared light.
 
-It compares the full sensor setup with reduced setups on existing research datasets.
+It compares a full sensor setup with reduced setups on existing research datasets. Which datasets is still being decided.
 
 This is a student research project. It is **not** a medical or diagnostic tool.
 
-- Background, goals, and deliverables: [`docs/project-brief.md`](docs/project-brief.md)
-- Verified facts about the datasets and prior work: [`docs/known-facts.md`](docs/known-facts.md)
+- Background, goals, and deliverables: [`docs/internship-context.md`](docs/internship-context.md)
+- Papers and datasets to start from: [`docs/reading-list.md`](docs/reading-list.md)
 
 ## Status
 
@@ -20,4 +20,4 @@ Restarted from scratch on 2026-12-08. Planning is in progress in this repo's Git
 
 ## Data
 
-No data is stored in this repo. The main dataset (Yi et al., 2023) is available only by request from its authors, and it must never be committed here.
+No data is stored in this repo. Data shared privately by researchers must never be committed here.
