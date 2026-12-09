@@ -34,7 +34,7 @@ Some key words:
 | Dataset | What it is | Status |
 |---|---|---|
 | **Yi et al. 2023** (depression vs. healthy, EEG + fNIRS) | The main dataset for the real question. | Available **only by request** from the authors. **No request has been sent yet.** A draft email is in [`yi-data-request.md`](yi-data-request.md). |
-| **PhysioNet EEG–fNIRS stress dataset** | Public, free to download. Measures stress-task conditions, **not** depression. | Usable now for practice, or as a fallback. |
+| **PhysioNet EEG–fNIRS stress dataset** | Public, free to download. Measures stress-task conditions, **not** depression. | Available now. A possible main dataset if Yi never arrives. |
 
 Verified facts about both datasets, plus the author contacts, are in [`known-facts.md`](known-facts.md).
 
@@ -85,7 +85,7 @@ General expectations from the outline: take ownership, keep the manager informed
 
 ## Lessons from the first attempt
 
-- The first attempt spent a long time on planning: many research notes, a decision map with about a dozen decision tickets, and a mock-up of the workflow. It never reached a working analysis or any results. **This time, get to a small working analysis early, then improve it.**
+- The first attempt spent a long time on planning: many research notes, a decision map with about a dozen decision tickets, and a mock-up of the workflow. It never reached any results. **This time, keep planning short and go straight to the main analysis.** The student does **not** want a separate practice or pilot analysis first. Plan only what the main analysis needs, then build it.
 - The student found dense screens and long explanations hard to use. A one-step-at-a-time view worked better. **Keep outputs short, and show one action and its outcome at a time.**
 - Some facts from the first attempt are worth keeping. They are in [`known-facts.md`](known-facts.md), so they don't need to be researched again.
 
